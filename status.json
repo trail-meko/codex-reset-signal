@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:37:02.604Z",
+  "updatedAt": "2026-12-16T07:27:43.792Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T21:28:53.033Z",
-    "lastSuccessAt": "2026-12-14T21:28:53.033Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-16T07:27:43.784Z",
+    "lastSuccessAt": "2026-12-16T07:27:43.784Z",
+    "lastRunStatus": "checked-8-posts"
   },
   "latestObservedPost": {
-    "id": "2132580017188319690",
-    "text": "@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it",
-    "url": "https://x.com/thsottiaux/status/2132580017188319690",
-    "postCreatedAt": "2026-12-14T20:54:32.000Z"
+    "id": "2133034930909409477",
+    "text": "@Nonsolay Plot twist would be that top left is also a model",
+    "url": "https://x.com/thsottiaux/status/2133034930909409477",
+    "postCreatedAt": "2026-12-16T03:02:12.000Z"
   },
   "latest": {
     "reset": {
