@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:27:08.480Z",
+  "updatedAt": "2026-12-20T01:18:13.628Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T22:27:08.448Z",
-    "lastSuccessAt": "2026-12-19T22:27:08.448Z",
+    "lastCheckedAt": "2026-12-20T01:18:13.618Z",
+    "lastSuccessAt": "2026-12-20T01:18:13.618Z",
     "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2134413765903069224",
-    "text": "Back to 100%. What will you do this weekend?",
-    "url": "https://x.com/thsottiaux/status/2134413765903069224",
-    "postCreatedAt": "2026-12-19T22:21:11.000Z"
+    "id": "2134451829195063562",
+    "text": "@_philschmid Interesting",
+    "url": "https://x.com/thsottiaux/status/2134451829195063562",
+    "postCreatedAt": "2026-12-20T00:52:26.000Z"
   },
   "latest": {
     "reset": {
