@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T01:15:34.221Z",
+  "updatedAt": "2026-12-23T07:19:38.223Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-22T21:04:35.083Z",
-    "lastSuccessAt": "2026-12-22T21:04:35.083Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-23T07:19:38.215Z",
+    "lastSuccessAt": "2026-12-23T07:19:38.215Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2135459661264621631",
-    "text": "@TimJayas You're special too",
-    "url": "https://x.com/thsottiaux/status/2135459661264621631",
-    "postCreatedAt": "2026-12-22T19:37:12.000Z"
+    "id": "2135615064686363040",
+    "text": "@lucas_builds https://t.co/0EnggJ1HZH",
+    "url": "https://x.com/thsottiaux/status/2135615064686363040",
+    "postCreatedAt": "2026-12-23T05:54:43.000Z"
   },
   "latest": {
     "reset": {
